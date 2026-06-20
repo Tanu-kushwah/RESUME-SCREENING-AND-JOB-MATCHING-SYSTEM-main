@@ -1,0 +1,10 @@
+Flask
+pdfplumber
+sentence-transformers
+pymongo
+gunicorn
+requests
+numpy
+flask-cors
+PyPDF2
+python-docx
